@@ -1,0 +1,4 @@
+rsid,effect_allele,other_allele,beta,p_value,sample_size,genome_build
+rs12345,A,G,0.12,0.000001,10000,GRCh37
+rs_bad_beta,C,T,not-a-number,0.02,8000,GRCh38
+rs_bad_numeric,A,G,0.2,not-a-p-value,not-an-integer,GRCh37

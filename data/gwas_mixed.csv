@@ -1,0 +1,4 @@
+rsid,effect_allele,other_allele,beta,p_value,sample_size,genome_build
+rs12345,A,G,0.12,0.000001,10000,GRCh37
+rs_bad_1,A,A,0.08,0.02,9000,GRCh38
+rs_bad_2,C,T,-0.03,1.4,0,hg19

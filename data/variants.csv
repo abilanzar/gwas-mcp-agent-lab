@@ -1,0 +1,4 @@
+rsid,chromosome,position,effect_allele,other_allele,beta,p_value,trait
+rs12345,1,123456,A,G,0.12,0.000001,synthetic_biomarker
+rs67890,6,654321,T,C,-0.08,0.002,synthetic_biomarker
+rs11111,19,111111,C,T,0.21,0.00000001,synthetic_outcome

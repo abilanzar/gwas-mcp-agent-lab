@@ -1,0 +1,2 @@
+rsid,effect_allele,other_allele,beta,p_value,sample_size
+rs12345,A,G,0.12,0.000001,10000
